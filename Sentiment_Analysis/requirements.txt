@@ -1,0 +1,5 @@
+dotenv
+openai
+tiktoken
+torch
+transformers
